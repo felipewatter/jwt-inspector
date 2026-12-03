@@ -1,5 +1,10 @@
 # JWT Inspector
 
+[![Release](https://img.shields.io/github/v/release/felipewatter/jwt-inspector)](https://github.com/felipewatter/jwt-inspector/releases/latest)
+
+> **Versionamento:** a versão do pacote consta em `package.json` e na release oficial. O comando `--version` da CLI ainda contém o literal histórico `1.1.0`; use o manifesto e a tag para identificar a versão instalada. Exemplos que exibem essa versão reproduzem a saída atual da CLI.
+
+
 [![CI](https://github.com/felipewatter/jwt-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/jwt-inspector/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/felipewatter/jwt-inspector)](https://github.com/felipewatter/jwt-inspector/releases)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
